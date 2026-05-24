@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wondatir A. Gebre — Development & Trade Economist</title>
+<meta name="description" content="Wondatir A. Gebre, PhD candidate in Economics at Lancaster University. Research in development economics, international trade, infrastructure, climate, and gender in Sub-Saharan Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1d21;
+    --ink-soft:#4a4f57;
+    --paper:#f7f4ee;
+    --paper-2:#efeae0;
+    --navy:#1f3a5f;
+    --rust:#9c4a2e;
+    --line:#d8d1c4;
+    --accent:#1f4e79;
+    --maxw:920px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Newsreader',Georgia,serif;
+    font-size:18px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  /* subtle paper grain */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:radial-gradient(var(--line) 0.5px,transparent 0.5px);
+    background-size:22px 22px;opacity:.25;
+  }
+  .wrap{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+  /* ---------- header ---------- */
+  header{padding:64px 0 30px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:'Fraunces',serif;font-weight:500;letter-spacing:.18em;
+    text-transform:uppercase;font-size:12px;color:var(--rust)}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(34px,6vw,56px);
+    line-height:1.02;letter-spacing:-.01em;margin:10px 0 6px;color:var(--ink)}
+  .tagline{font-size:clamp(18px,2.4vw,22px);color:var(--ink-soft);font-style:italic;max-width:40ch}
+  .affil{margin-top:18px;font-size:16px;color:var(--ink-soft)}
+  .affil strong{color:var(--ink);font-weight:500}
+
+  nav{position:sticky;top:0;z-index:5;background:rgba(247,244,238,.86);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:26px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  nav a{font-family:'Fraunces',serif;font-size:13px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--ink-soft);text-decoration:none;
+    border-bottom:1.5px solid transparent;padding-bottom:2px;transition:.2s}
+  nav a:hover{color:var(--accent);border-color:var(--accent)}
+
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:14px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--rust);margin-bottom:26px;
+    display:flex;align-items:baseline;gap:14px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  p{margin-bottom:16px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,78,121,.3);transition:.2s}
+  a:hover{border-color:var(--accent)}
+
+  .lead{font-size:20px;color:var(--ink-soft)}
+  .lead strong{color:var(--ink);font-weight:500}
+
+  /* ---------- papers ---------- */
+  .paper{padding:22px 0;border-top:1px solid var(--line);display:grid;
+    grid-template-columns:1fr;gap:6px}
+  .paper:first-of-type{border-top:none}
+  .paper .ttl{font-family:'Fraunces',serif;font-weight:600;font-size:20px;
+    line-height:1.25;color:var(--ink)}
+  .paper .meta{font-size:15px;color:var(--ink-soft);font-style:italic}
+  .paper .status{display:inline-block;font-family:'Fraunces',serif;font-style:normal;
+    font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--paper-2);border:1px solid var(--line);
+    border-radius:3px;padding:2px 9px;color:var(--ink-soft);margin-right:6px}
+  .paper .abs{font-size:16px;color:var(--ink-soft);margin-top:4px}
+  .paper .links{font-size:14px;margin-top:4px}
+  .paper .links a{margin-right:16px;font-family:'Fraunces',serif;font-size:13px;
+    letter-spacing:.04em;text-transform:uppercase;border:none}
+  .coauth{font-style:normal;color:var(--ink)}
+
+  /* ---------- fields / lists ---------- */
+  .fields{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .chip{font-family:'Fraunces',serif;font-size:13px;letter-spacing:.03em;
+    background:var(--paper-2);border:1px solid var(--line);border-radius:20px;
+    padding:6px 16px;color:var(--ink)}
+  ul.clean{list-style:none}
+  ul.clean li{padding:10px 0;border-top:1px solid var(--line);display:flex;
+    justify-content:space-between;gap:20px;align-items:baseline}
+  ul.clean li:first-child{border-top:none}
+  ul.clean .yr{font-family:'Fraunces',serif;font-size:14px;color:var(--rust);
+    white-space:nowrap;letter-spacing:.04em}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+  .contact-grid a{display:block;font-family:'Fraunces',serif;font-size:15px;
+    border:1px solid var(--line);border-radius:6px;padding:16px 18px;
+    background:var(--paper-2);color:var(--ink);transition:.2s}
+  .contact-grid a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+  .contact-grid .k{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--rust);margin-bottom:4px}
+
+  footer{padding:40px 0 60px;font-size:14px;color:var(--ink-soft);text-align:center}
+
+  /* ---------- reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  @media(max-width:560px){
+    body{font-size:17px}
+    header{padding:44px 0 24px}
+    nav .wrap{gap:16px}
+    section{padding:40px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Development &middot; Trade &middot; Economics</div>
+    <h1>Wondatir A. Gebre</h1>
+    <p class="tagline">Empirical economist working on trade, infrastructure, climate, and gender in Sub-Saharan Africa.</p>
+    <p class="affil">PhD Candidate in Economics &nbsp;&middot;&nbsp; <strong>Lancaster University Management School</strong> &nbsp;&middot;&nbsp; On the 2026&ndash;27 economics job market</p>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#fields">Fields</a>
+    <a href="#cv">CV &amp; Talks</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="about">
+  <div class="wrap reveal">
+    <h2>About</h2>
+    <p class="lead">I am a development economist completing my PhD at Lancaster University. My research uses <strong>firm- and grid-level microdata</strong> from Ethiopia to ask how trade liberalisation, road infrastructure, and climate shocks shape <strong>productivity, employment, conflict, and gender outcomes</strong> in low-income economies.</p>
+    <p>My work combines administrative censuses, geospatial data, and modern causal-inference methods &mdash; staggered difference-in-differences, local projections, and instrumental-variable strategies built on geography. A common thread is that the gains from policy reform are not evenly distributed: who benefits from trade, roads, or investment depends on connectivity, climate exposure, and pre-existing structural constraints.</p>
+    <p>I am on the <strong>2026&ndash;27 academic job market</strong> and available for interviews.</p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap reveal">
+    <h2>Research</h2>
+
+    <div class="paper">
+      <div class="ttl">Trade Liberalisation, Roads, and Female Employment: Evidence from Ethiopia</div>
+      <div class="meta">with Pavel Chakraborty <span class="coauth">(University of Bath)</span></div>
+      <div><span class="status">Job Market Paper</span></div>
+      <p class="abs">A one-percentage-point cut in input tariffs raises the female employment share by 0.9 pp and the number of female workers by 3.8%. The effect is 1.32 pp larger in better-connected towns: trade reform and road infrastructure are <em>complements</em> in pulling women into formal manufacturing. First firm-level, gender-disaggregated evidence on trade and gender for Sub-Saharan Africa.</p>
+      <div class="links">
+        <a href="#">Draft (PDF)</a>
+        <a href="#">Slides</a>
+      </div>
+    </div>
+
+    <div class="paper">
+      <div class="ttl">When the Rains Fail: Drought and Firm Productivity in Ethiopian Manufacturing</div>
+      <div class="meta">with Lorenza Rossi <span class="coauth">(Lancaster)</span> &amp; Pavel Chakraborty <span class="coauth">(Bath)</span></div>
+      <div><span class="status">Working Paper</span></div>
+      <p class="abs">First firm-level causal evidence on drought and total factor productivity in Sub-Saharan African manufacturing. Drought exposure lowers TFP by 2&ndash;3.5%, with effects that are lagged, persistent, and concentrated where credit constraints bind. Road access reduces vulnerability.</p>
+      <div class="links">
+        <a href="#">Draft (PDF)</a>
+      </div>
+    </div>
+
+    <div class="paper">
+      <div class="ttl">Climate Shocks and the Long-Run Geography of Foreign Direct Investment</div>
+      <div class="meta">Sole authored</div>
+      <div><span class="status">Working Paper</span></div>
+      <p class="abs">Communities exposed to the 1983&ndash;84 Ethiopian drought are 10&ndash;14 pp less likely to host foreign direct investment three decades later. The effect operates through a human-capital channel: drought-driven losses in schooling persist and depress later investment.</p>
+      <div class="links">
+        <a href="#">Draft (PDF)</a>
+      </div>
+    </div>
+
+    <div class="paper">
+      <div class="ttl">Infrastructure as Peace or Peril? Roads and the Diffusion of Conflict in Ethiopia</div>
+      <div class="meta">with Jean-Fran&ccedil;ois Maystadt <span class="coauth">(Lancaster)</span></div>
+      <div><span class="status">Work in Progress</span></div>
+      <p class="abs">Whether the road network built under Ethiopia's RSDP (1996&ndash;2024) promotes peace or facilitates the spatial diffusion of conflict, using a grid-level panel, staggered difference-in-differences, and a market-access instrument.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="fields">
+  <div class="wrap reveal">
+    <h2>Fields &amp; Methods</h2>
+    <p>Primary fields: <strong>Development Economics</strong> and <strong>International Trade</strong>. Secondary interests in environmental economics, economic geography, and the economics of gender.</p>
+    <div class="fields">
+      <span class="chip">Development Economics</span>
+      <span class="chip">International Trade</span>
+      <span class="chip">Infrastructure &amp; Roads</span>
+      <span class="chip">Climate &amp; Environment</span>
+      <span class="chip">Gender &amp; Labour</span>
+      <span class="chip">Conflict</span>
+      <span class="chip">Applied Microeconometrics</span>
+      <span class="chip">Spatial / GIS Methods</span>
+    </div>
+  </div>
+</section>
+
+<section id="cv">
+  <div class="wrap reveal">
+    <h2>CV &amp; Selected Talks</h2>
+    <p style="margin-bottom:24px"><a href="#"><strong>Download full CV (PDF)</strong></a> &nbsp;&middot;&nbsp; updated <span id="cvdate"></span></p>
+    <ul class="clean">
+      <li><span>3<sup>rd</sup> Symposium on Evidence of Economic Development (SEED), University of Bath</span><span class="yr">2026</span></li>
+      <li><span>Centre for the Study of African Economies (CSAE), Oxford &mdash; visiting fellowship application</span><span class="yr">2027</span></li>
+      <li><span>Lancaster University Management School &mdash; departmental seminars</span><span class="yr">2024&ndash;26</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap reveal">
+    <h2>Contact</h2>
+    <p style="margin-bottom:24px">The best way to reach me is by email. I am happy to share working drafts and replication code on request.</p>
+    <div class="contact-grid">
+      <a href="mailto:w.a.gebre@lancaster.ac.uk"><span class="k">Email</span>w.a.gebre@lancaster.ac.uk</a>
+      <a href="#"><span class="k">Google Scholar</span>View profile</a>
+      <a href="#"><span class="k">LinkedIn</span>Connect</a>
+      <a href="#"><span class="k">CV</span>Download PDF</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    &copy; <span id="yr"></span> Wondatir A. Gebre &middot; Lancaster University Management School &middot; Lancaster, UK
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('cvdate').textContent =
+    new Date().toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+  const io = new IntersectionObserver((es)=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
